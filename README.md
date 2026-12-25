@@ -60,12 +60,6 @@ I used ChatGPT and Claude to brainstorm solutions, debug issues, and help estima
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-## Author
-
 - Website - [Chinedu Ukpai](https://www.your-site.com)
 - Frontend Mentor - [@CeeJay6813](https://www.frontendmentor.io/profile/CeeJay6813)
 - Twitter - [@Nedu680](https://x.com/Nedu680)
